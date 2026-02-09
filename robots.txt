@@ -1,0 +1,22 @@
+# Robots.txt for Rawat Catering Services Website
+
+User-agent: *
+Allow: /
+
+# Disallow admin areas (if any)
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+
+# Disallow PHP files from being crawled directly
+Disallow: /*.php$
+
+# Allow CSS and JS
+Allow: /css/
+Allow: /js/
+
+# Sitemap
+Sitemap: https://yourdomain.com/sitemap.xml
+
+# Crawl-delay (optional, adjust as needed)
+Crawl-delay: 10
